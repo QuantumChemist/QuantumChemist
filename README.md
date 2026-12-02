@@ -22,25 +22,25 @@ If my life had a [theme song](https://youtu.be/cG5ejJU_Y5E?si=tNYSqm_VRJPfStwP).
 <table>
   <tr>
     <td align="center" width="150">
-      <img src="https://techstack-generator.vercel.app/cpp-icon.svg" width="50" height="50" alt="C++" />
+      <img src="https://skillicons.dev/icons?i=cpp" width="50" height="50" alt="C++" />
       <br><strong>C++</strong>
     </td>
     <td align="center" width="150">
-      <img src="https://techstack-generator.vercel.app/csharp-icon.svg" width="50" height="50" alt="C#" />
+      <img src="https://skillicons.dev/icons?i=cs" width="50" height="50" alt="C#" />
       <br><strong>C#</strong>
     </td>
     <td align="center" width="150">
-      <img src="https://techstack-generator.vercel.app/js-icon.svg" width="50" height="50" alt="JavaScript" />
+      <img src="https://skillicons.dev/icons?i=js" width="50" height="50" alt="JavaScript" />
       <br><strong>JavaScript</strong>
     </td>
     <td align="center" width="150">
-      <img src="https://techstack-generator.vercel.app/ts-icon.svg" width="50" height="50" alt="TypeScript" />
+      <img src="https://skillicons.dev/icons?i=ts" width="50" height="50" alt="TypeScript" />
       <br><strong>TypeScript</strong>
     </td>
   </tr>
   <tr>
     <td align="center" width="150">
-      <img src="https://techstack-generator.vercel.app/github-icon.svg" alt="GitHub" width="50" height="50" />
+      <img src="https://skillicons.dev/icons?i=github" alt="GitHub" width="50" height="50" />
       <br><strong>GitHub</strong>
     </td>
     <td align="center" width="150">
@@ -48,7 +48,7 @@ If my life had a [theme song](https://youtu.be/cG5ejJU_Y5E?si=tNYSqm_VRJPfStwP).
       <br><strong>Git</strong>
     </td>
     <td align="center" width="150">
-      <img src="https://techstack-generator.vercel.app/raspberrypi-icon.svg" width="50" height="50" alt="Raspberry Pi" />
+      <img src="https://skillicons.dev/icons?i=raspberrypi" width="50" height="50" alt="Raspberry Pi" />
       <br><strong>Raspberry Pi</strong>
     </td>
         <td align="center" width="150">
@@ -70,7 +70,7 @@ If my life had a [theme song](https://youtu.be/cG5ejJU_Y5E?si=tNYSqm_VRJPfStwP).
       <br><strong>MongoDB</strong>
     </td>
     <td align="center" width="150">
-      <img src="https://techstack-generator.vercel.app/mysql-icon.svg" width="50" height="50" alt="MySQL" />
+      <img src="https://skillicons.dev/icons?i=mysql" width="50" height="50" alt="MySQL" />
       <br><strong>MySQL</strong>
     </td>
       </tr>
@@ -84,7 +84,7 @@ If my life had a [theme song](https://youtu.be/cG5ejJU_Y5E?si=tNYSqm_VRJPfStwP).
       <br><strong>Linux</strong>
     </td>
         <td align="center" width="150">
-      <img src="https://techstack-generator.vercel.app/python-icon.svg" width="50" height="50" alt="Python" />
+      <img src="https://skillicons.dev/icons?i=python" width="50" height="50" alt="Python" />
       <br><strong>Python</strong>
     </td>
         <td align="center" width="150">
