@@ -22,7 +22,7 @@ If my life had a [theme song](https://youtu.be/cG5ejJU_Y5E?si=tNYSqm_VRJPfStwP).
 * **[stackfuel-portfolio-projekt](https://github.com/QuantumChemist/stackfuel-portfolio-projekt)** — Data science portfolio project completed during the StackFuel training program.
 
 #### 🤖 AI, Agents & Interactive Bots
-* **[SmartCityFarmAgent](https://scientificintelligence.org/campaigns/osi-hackathon-2026/submissions/99)** — EnkiPonics' contribution to the OSI hackthon 2026.
+* **[SmartCityFarmAgent](https://scientificintelligence.org/campaigns/osi-hackathon-2026/submissions/99)** — EnkiPonics' contribution to the OSI hackathon 2026.
 * **[Parse-Patrol](https://github.com/ndaelman-hu/parse-patrol)** — Contributor to Python tool for parsing large quantum chemistry files powered by MCP servers and AI agents.
 * **[OpenGLaDOS](https://github.com/QuantumChemist/OpenGLaDOS)** — Developer of Python-based interactive AI Discord chatbot.
 * **[open-maind](https://github.com/QuantumChemist/open-maind)** — Developer of TypeScript-based interactive AI Discord chatbot.
