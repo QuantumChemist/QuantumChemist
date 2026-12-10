@@ -18,7 +18,7 @@ If my life had a [theme song](https://youtu.be/cG5ejJU_Y5E?si=tNYSqm_VRJPfStwP).
 
 ### 🚀 Software Contributions & Projects
 
-* **[stackfuel-portfolio-project](https://github.com/QuantumChemist/stackfuel-portfolio-project)** — Data science portfolio project completed during the StackFuel training program.
+* **[stackfuel-portfolio-projekt](https://github.com/QuantumChemist/stackfuel-portfolio-projekt)** — Data science portfolio project completed during the StackFuel training program.
 * **[SmartCityFarmAgent](https://scientificintelligence.org/campaigns/osi-hackathon-2026/submissions/99)** — EnkiPonics' contribution to the OSI hackthon 2026.
 * **[LOBSTER](http://cohp.de)** — Former core C++ developer of chemical-bonding analysis (COHP/COOP/COBI) from plane-wave DFT calculations.
 * **[AutoPLEX](https://github.com/autoatml/autoplex)** — Original lead developer of automated Python workflows for generating and benchmarking machine-learned interatomic potentials (MLIPs).
