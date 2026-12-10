@@ -18,16 +18,17 @@ If my life had a [theme song](https://youtu.be/cG5ejJU_Y5E?si=tNYSqm_VRJPfStwP).
 
 ### 🚀 Software Contributions & Projects
 
+* **[stackfuel-portfolio-project](https://github.com/QuantumChemist/stackfuel-portfolio-project)** — Data science portfolio project completed during the StackFuel training program.
+* **[SmartCityFarmAgent](https://scientificintelligence.org/campaigns/osi-hackathon-2026/submissions/99)** — EnkiPonics' contribution to the OSI hackthon 2026.
 * **[LOBSTER](http://cohp.de)** — Former core C++ developer of chemical-bonding analysis (COHP/COOP/COBI) from plane-wave DFT calculations.
-* **[AutoPLEX](https://github.com)** — Original lead developer of automated Python workflows for generating and benchmarking machine-learned interatomic potentials (MLIPs).
-* **[LobsterPy](https://github.com)** — Contributor to Python package for automatic analysis and plotting of LOBSTER quantum-chemical bonding outputs.
-* **[pymatgen](https://github.com)** — Contributor to the open-source Python Materials Genomics library for materials analysis.
-* **[atomate2](https://github.com)** — Contributor to high-throughput computational materials science workflows within the Materials Project ecosystem.
+* **[AutoPLEX](https://github.com/autoatml/autoplex)** — Original lead developer of automated Python workflows for generating and benchmarking machine-learned interatomic potentials (MLIPs).
+* **[LobsterPy](https://github.com/DigiMatChem/LobsterPy)** — Contributor to Python package for automatic analysis and plotting of LOBSTER quantum-chemical bonding outputs.
+* **[pymatgen](https://github.com/materialsproject/pymatgen)** — Contributor to the open-source Python Materials Genomics library for materials analysis.
+* **[atomate2](https://github.com/materialsproject/atomate2)** — Contributor to high-throughput computational materials science workflows within the Materials Project ecosystem.
 * **[jobflow-remote](https://github.com/Matgenix/jobflow-remote)** — Contributor to the Python package for executing and managing `jobflow` workflows on remote HPC resources.
 * **[QToolKit](https://github.com/Matgenix/qtoolkit)** — Contributor to the Python interface for interacting with HPC queue managers (Slurm, PBS, SGE).
-* **[Parse-Patrol](https://github.com)** — Contributor to Python tool for parsing large quantum chemistry files powered by MCP servers and AI agents.
-* **[OpenGLaDOS](https://github.com)** — Developer of Python-based interactive AI Discord chatbot.
-* **[stackfuel-portfolio-project](https://github.com)** — Data science portfolio project completed during the StackFuel training program.
+* **[Parse-Patrol](https://github.com/ndaelman-hu/parse-patrol)** — Contributor to Python tool for parsing large quantum chemistry files powered by MCP servers and AI agents.
+* **[OpenGLaDOS](https://github.com/QuantumChemist/OpenGLaDOS)** — Developer of Python-based interactive AI Discord chatbot.
   
 ---
 
