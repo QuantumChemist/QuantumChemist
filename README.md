@@ -18,21 +18,28 @@ If my life had a [theme song](https://youtu.be/cG5ejJU_Y5E?si=tNYSqm_VRJPfStwP).
 
 ### 🚀 Software Contributions & Projects
 
+#### 🔬 Data Science
 * **[stackfuel-portfolio-projekt](https://github.com/QuantumChemist/stackfuel-portfolio-projekt)** — Data science portfolio project completed during the StackFuel training program.
+
+#### 🤖 AI, Agents & Interactive Bots
 * **[SmartCityFarmAgent](https://scientificintelligence.org/campaigns/osi-hackathon-2026/submissions/99)** — EnkiPonics' contribution to the OSI hackthon 2026.
-* **[LOBSTER](http://cohp.de)** — Former core C++ developer of chemical-bonding analysis (COHP/COOP/COBI) from plane-wave DFT calculations.
-* **[AutoPLEX](https://github.com/autoatml/autoplex)** — Original lead developer of automated Python workflows for generating and benchmarking machine-learned interatomic potentials (MLIPs).
-* **[LobsterPy](https://github.com/DigiMatChem/LobsterPy)** — Contributor to Python package for automatic analysis and plotting of LOBSTER quantum-chemical bonding outputs.
-* **[LobsterPyGUI](https://github.com/QuantumChemist/LobsterPyGUI)** — Developer of the C++-based graphical user interface for LobsterPy
-* **[pymatgen](https://github.com/materialsproject/pymatgen)** — Contributor to the open-source Python Materials Genomics library for materials analysis.
-* **[atomate2](https://github.com/materialsproject/atomate2)** — Contributor to high-throughput computational materials science workflows within the Materials Project ecosystem.
-* **[jobflow-remote](https://github.com/Matgenix/jobflow-remote)** — Contributor to the Python package for executing and managing `jobflow` workflows on remote HPC resources.
-* **[QToolKit](https://github.com/Matgenix/qtoolkit)** — Contributor to the Python interface for interacting with HPC queue managers (Slurm, PBS, SGE).
-* **[python-workflow-definition](https://github.com/pythonworkflow/python-workflow-definition)** — Contributor to Python Workflow Definition: workflow interoperability for aiida, jobflow and pyiron.
 * **[Parse-Patrol](https://github.com/ndaelman-hu/parse-patrol)** — Contributor to Python tool for parsing large quantum chemistry files powered by MCP servers and AI agents.
 * **[OpenGLaDOS](https://github.com/QuantumChemist/OpenGLaDOS)** — Developer of Python-based interactive AI Discord chatbot.
 * **[open-maind](https://github.com/QuantumChemist/open-maind)** — Developer of TypeScript-based interactive AI Discord chatbot.
-  
+
+#### ⚛️ Quantum Chemistry & Materials Science
+* **[LOBSTER](http://cohp.de)** — Former core C++ developer of chemical-bonding analysis (COHP/COOP/COBI) from plane-wave DFT calculations.
+* **[LobsterPy](https://github.com/DigiMatChem/LobsterPy)** — Contributor to Python package for automatic analysis and plotting of LOBSTER quantum-chemical bonding outputs.
+* **[LobsterPyGUI](https://github.com/QuantumChemist/LobsterPyGUI)** — Developer of the C++-based graphical user interface for LobsterPy.
+* **[pymatgen](https://github.com/materialsproject/pymatgen)** — Contributor to the open-source Python Materials Genomics library for materials analysis.
+* **[atomate2](https://github.com/materialsproject/atomate2)** — Contributor to high-throughput computational materials science workflows within the Materials Project ecosystem.
+
+#### ⚙️ Scientific Workflows & HPC 
+* **[AutoPLEX](https://github.com/autoatml/autoplex)** — Original lead developer of automated Python workflows for generating and benchmarking machine-learned interatomic potentials (MLIPs).
+* **[jobflow-remote](https://github.com/Matgenix/jobflow-remote)** — Contributor to the Python package for executing and managing `jobflow` workflows on remote HPC resources.
+* **[QToolKit](https://github.com/Matgenix/qtoolkit)** — Contributor to the Python interface for interacting with HPC queue managers (Slurm, PBS, SGE).
+* **[python-workflow-definition](https://github.com/pythonworkflow/python-workflow-definition)** — Contributor to Python Workflow Definition: workflow interoperability for aiida, jobflow and pyiron.
+
 ---
 
 ### 💻 Tech Stack
