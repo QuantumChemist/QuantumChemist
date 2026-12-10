@@ -123,6 +123,12 @@ If my life had a [theme song](https://youtu.be/cG5ejJU_Y5E?si=tNYSqm_VRJPfStwP).
 </div>
 
 </br>
+
+---
+
+[![@QuantumChemist's GitHub Wrapped 2026](https://git-wrapped.com/api/github/wrapped-card?username=QuantumChemist&theme=2)](https://git-wrapped.com/2026/QuantumChemist)
+
+
 <!--
 ### 🧾 [freeCodeCamp](https://github.com/freeCodeCamp) Certificates
 -->
