@@ -1,24 +1,77 @@
-[![Linkedin: Christina Ertural](https://img.shields.io/badge/-Christina%20Ertural-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/christina-ertural/)](https://www.linkedin.com/in/christina-ertural/)
+<!--[![Linkedin: Christina Ertural](https://img.shields.io/badge/-Christina%20Ertural-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/christina-ertural/)](https://www.linkedin.com/in/christina-ertural/)
 [![GitHub Stars](https://img.shields.io/github/stars/QuantumChemist?style=social)](https://github.com/QuantumChemist)
 [![GitHub Followers](https://img.shields.io/github/followers/QuantumChemist?style=social)](https://github.com/QuantumChemist)
 
-<a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com?lines=👋🏻+Hi,+I'm+Chris;🧪+Theoretical+Chemistry;📊+Materials+Informatics;🤖+Machine%20Learning+and+Artificial+Intelligence&center=auto&width=500&height=50"></a>
+<a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com?lines=👋🏻+Hi,+I'm+Chris;🧪+Theoretical+Chemistry;📊+Materials+Informatics;🤖+Machine%20Learning+and+Artificial+Intelligence&center=auto&width=500&height=50"></a> -->
+
+# Hi, I'm Chris 👋🏻
+
+**Christina Ertural · Senior Software Architect · Computational Scientist · Full Stack Quantum Chemist**
+
+I turn research code into software other people can rely on: automated Python workflows, HPC and data pipelines, and machine learning for materials science and beyond.
+
+[![Website](https://img.shields.io/badge/Website-quantumchemist.de-1f6feb?style=flat-square)](https://quantumchemist.de/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Christina_Ertural-0a66c2?style=flat-square)](https://www.linkedin.com/in/christina-ertural/)
+
+- 🌱 **Now:** Co-founder and lead AI architect at EnkiPonics (pre-founding), building AI for aquaponics operations
+- 🔬 **Before:** PostDoc at BAM Berlin (ML and workflow software), visiting researcher at the University of Oxford, PhD in chemistry at RWTH Aachen
+- 📍 Berlin, open to dedicated roles and project-based work
 
 ---
-Hi, I'm Chris,👋🏻 You can check out more [on my website](https://quantumchemist.de/).
 
-If my life had a [theme song](https://youtu.be/cG5ejJU_Y5E?si=tNYSqm_VRJPfStwP).
+## Selected work
 
-<!-- -->
+### [autoplex](https://github.com/autoatml/autoplex) · original lead developer
+
+Automated Python workflows for generating and benchmarking machine-learned interatomic potentials, built on atomate2, jobflow and MongoDB. Developed jointly by BAM and the University of Oxford.
+
+[![Paper](https://img.shields.io/badge/Paper-Nature_Communications_2025-b31b1b?style=flat-square)](https://doi.org/10.1038/s41467-025-62510-6)
+[![Downloads](https://img.shields.io/pepy/dt/autoplex?style=flat-square&label=downloads)](https://pepy.tech/project/autoplex)
+[![Stars](https://img.shields.io/github/stars/autoatml/autoplex?style=flat-square)](https://github.com/autoatml/autoplex)
+
+### [LOBSTER](http://cohp.de) · former core developer
+
+C++ software for chemical-bonding analysis (COHP/COOP/COBI) from plane-wave DFT calculations. I also built [LobsterPyGUI](https://github.com/QuantumChemist/LobsterPyGUI), a C++ desktop interface, and contribute to [LobsterPy](https://github.com/DigiMatChem/LobsterPy) ([JOSS paper](https://joss.theoj.org/papers/4e8524125e36486c65a4b435bbfe2df2)).
+
+### [SmartCityFarmAgent](https://scientificintelligence.org/campaigns/osi-hackathon-2026/submissions/99) · creator
+
+AI agent prototype for automated aquaponics operations at SmartCityFarm e.V. Berlin, combining LSTMs, YOLO and Bayesian networks. OSI Hackathon 2026.
+
+### [Parse-Patrol](https://github.com/ndaelman-hu/parse-patrol) · contributor
+
+Python tool that parses large quantum chemistry files using MCP servers and AI agents. LLM Hackathon 2025.
+
 ---
-### 📊 Some stats (December 2026)
-<a href="https://github.com/ryo-ma/github-profile-trophy/commit/d4b62d889581e4a24818640da66fadaad6f0c5e1">
-  <img src="https://www.quantumchemist.de/utils//trophy.svg" alt="trophy" />
-</a>
+
+## Open source contributions
+
+| Project | What it does |
+| --- | --- |
+| [pymatgen](https://github.com/materialsproject/pymatgen) | Python library for materials analysis |
+| [atomate2](https://github.com/materialsproject/atomate2) | High-throughput computational materials science workflows |
+| [jobflow-remote](https://github.com/Matgenix/jobflow-remote) | Runs jobflow workflows on remote HPC resources |
+| [QToolKit](https://github.com/Matgenix/qtoolkit) | Python interface to HPC queue managers (Slurm, PBS, SGE) |
+| [python-workflow-definition](https://github.com/pythonworkflow/python-workflow-definition) | Interoperability between aiida, jobflow and pyiron |
 
 ---
 
-### 🚀 Software Contributions & Projects
+## Tech
+
+- **Languages:** Python, C++, TypeScript/JavaScript, C#, SQL
+- **ML and AI:** interatomic potentials, LSTMs, CNNs, YOLO, Bayesian networks, MCP and LLM agents
+- **Workflows and HPC:** jobflow, atomate2, Slurm, Linux
+- **Data:** MongoDB, MySQL
+
+---
+
+## Off the clock
+
+- **[OpenGLaDOS](https://github.com/QuantumChemist/OpenGLaDOS):** a Python Discord chatbot that lives on a Raspberry Pi. She has been confusing people since 2024.
+- **[The Homologous Month Series](https://github.com/QuantumChemist/The-Homologous-Month-Series):** a privacy-first 13-month calendar and period tracker as a PWA, with no backend ([live app](https://www.quantumchemist.de/The-Homologous-Month-Series/)).
+
+<details>
+<summary>🚀 All projects with badges</summary>
+<br>
 
 #### 🔬 Data Science
 
@@ -46,10 +99,11 @@ If my life had a [theme song](https://youtu.be/cG5ejJU_Y5E?si=tNYSqm_VRJPfStwP).
 * **[`QToolKit`](https://github.com/Matgenix/qtoolkit)** ![Contributor](https://img.shields.io/badge/Contributor-2ea44f) ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) [![PyPI](https://img.shields.io/pypi/dm/qtoolkit?logo=pypi&logoColor=white&color=blue&label=PyPI)](https://pypi.python.org/pypi/qtoolkit) ![Stars](https://img.shields.io/github/stars/Matgenix/qtoolkit?logo=github) — Python interface for interacting with HPC queue managers (Slurm, PBS, SGE).
 * **[`python-workflow-definition`](https://github.com/pythonworkflow/python-workflow-definition)** ![Contributor](https://img.shields.io/badge/Contributor-2ea44f) ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) [![PyPI Downloads](https://img.shields.io/pepy/dt/python-workflow-definition?logo=pypi&logoColor=white&color=blue&label=PyPI)](https://pepy.tech/project/python-workflow-definition) ![Stars](https://img.shields.io/github/stars/pythonworkflow/python-workflow-definition?logo=github) — Python Workflow Definition: workflow interoperability for aiida, jobflow and pyiron.
 
+</details>
 
----
-
-### 💻 Tech Stack
+<details>
+<summary>💻 Tech stack, the fun version</summary>
+<br>
 
 <div align="center">
 <table>
@@ -129,13 +183,34 @@ If my life had a [theme song](https://youtu.be/cG5ejJU_Y5E?si=tNYSqm_VRJPfStwP).
 
 </div>
 
-</br>
+</details>
 
----
+<details>
+<summary>🏆 The obligatory trophy cabinet</summary>
+<br>
+
+<a href="https://github.com/ryo-ma/github-profile-trophy/commit/d4b62d889581e4a24818640da66fadaad6f0c5e1">
+  <img src="https://www.quantumchemist.de/utils/trophy.svg" alt="GitHub profile trophies" />
+</a>
+
+Not to be taken too seriously. [OpenGLaDOS](https://github.com/QuantumChemist/QuantumChemist.github.io/commits?author=openglados[bot]) renders and commits these herself, and I [fixed the account age calculation upstream](https://github.com/ryo-ma/github-profile-trophy/commit/d4b62d889581e4a24818640da66fadaad6f0c5e1) along the way.
+
+</details>
+
+<details>
+<summary>📊 Other gimmicks</summary>
+<br>
+
+<a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com?lines=👋🏻+Hi,+I'm+Chris;🧪+Theoretical+Chemistry;📊+Materials+Informatics;🤖+Machine%20Learning+and+Artificial+Intelligence&center=auto&width=500&height=50"></a>
+
+[![GitHub Stars](https://img.shields.io/github/stars/QuantumChemist?style=social)](https://github.com/QuantumChemist)
+[![GitHub Followers](https://img.shields.io/github/followers/QuantumChemist?style=social)](https://github.com/QuantumChemist)
+
+If my life had a [theme song](https://youtu.be/cG5ejJU_Y5E?si=tNYSqm_VRJPfStwP).
 
 [![@QuantumChemist's GitHub Wrapped 2026](https://git-wrapped.com/api/github/wrapped-card?username=QuantumChemist&theme=2)](https://git-wrapped.com/2026/QuantumChemist)
 
-
+</details>
 <!--
 ### 🧾 [freeCodeCamp](https://github.com/freeCodeCamp) Certificates
 -->
