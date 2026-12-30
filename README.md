@@ -58,9 +58,9 @@ Python tool that parses large quantum chemistry files using MCP servers and AI a
 ## Tech
 
 - **Languages:** Python, C++, TypeScript/JavaScript, C#, SQL
-- **ML and AI:** interatomic potentials, LSTMs, CNNs, YOLO, Bayesian networks, MCP and LLM agents
+- **ML and AI:** interatomic potentials (GAP, MACE), LSTMs, CNNs, YOLO, Bayesian networks, MCP and LLM agents
 - **Workflows and HPC:** jobflow, atomate2, Slurm, Linux
-- **Data:** MongoDB, MySQL
+- **Data:** MongoDB, MySQL, SQLite
 
 ---
 
