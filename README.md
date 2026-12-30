@@ -8,7 +8,7 @@
 
 **Christina Ertural · Senior Software Architect · Computational Scientist · Full Stack Quantum Chemist**
 
-I turn research code into software other people can rely on: automated Python workflows, HPC and data pipelines, and machine learning for materials science and beyond.
+I turn research code into software other people can rely on: automated Python workflows, HPC, data pipelines & machine learning.
 
 [![Website](https://img.shields.io/badge/Website-quantumchemist.de-1f6feb?style=flat-square)](https://quantumchemist.de/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Christina_Ertural-0a66c2?style=flat-square)](https://www.linkedin.com/in/christina-ertural/)
